@@ -1,0 +1,634 @@
+2026-06-22 12:31:56,595 | INFO | __main__ | ✅ Database initialized
+2026-06-22 12:34:27,656 | INFO | __main__ | ✅ Database initialized
+2026-06-22 12:34:27,911 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-22 12:34:27,913 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-22 12:34:27,913 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-22 12:34:27,913 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-22 12:34:28,837 | INFO | aiogram.dispatcher | Start polling
+2026-06-22 12:34:29,111 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-22 12:34:35,234 | INFO | aiogram.event | Update id=913508288 is handled. Duration 592 ms by bot id=8855624248
+2026-06-22 12:34:39,492 | INFO | aiogram.event | Update id=913508289 is handled. Duration 375 ms by bot id=8855624248
+2026-06-22 12:39:27,918 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 12:44:27 +05)" (scheduled at 2026-06-22 12:39:27.911431+05:00)
+2026-06-22 12:39:27,923 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 12:44:27 +05)" executed successfully
+2026-06-22 12:44:25,534 | INFO | aiogram.dispatcher | Polling stopped
+2026-06-22 12:44:25,535 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-06-22 12:44:25,535 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-22 12:44:25,897 | INFO | apscheduler.scheduler | Scheduler has been shut down
+2026-06-22 12:44:25,899 | INFO | aiogram.dispatcher | Polling stopped for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-22 12:47:48,180 | INFO | __main__ | ✅ Database initialized
+2026-06-22 12:47:48,398 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-22 12:47:48,433 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-22 12:47:48,434 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-22 12:47:48,434 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-22 12:47:49,270 | INFO | aiogram.dispatcher | Start polling
+2026-06-22 12:47:49,473 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-22 12:47:55,925 | INFO | aiogram.event | Update id=913508290 is handled. Duration 594 ms by bot id=8855624248
+2026-06-22 12:48:04,719 | INFO | aiogram.event | Update id=913508291 is handled. Duration 188 ms by bot id=8855624248
+2026-06-22 12:48:09,242 | INFO | aiogram.event | Update id=913508292 is handled. Duration 219 ms by bot id=8855624248
+2026-06-22 12:48:15,794 | INFO | aiogram.event | Update id=913508293 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:48:19,579 | INFO | aiogram.event | Update id=913508294 is handled. Duration 186 ms by bot id=8855624248
+2026-06-22 12:48:25,425 | INFO | aiogram.event | Update id=913508295 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:49:11,592 | INFO | aiogram.event | Update id=913508296 is handled. Duration 188 ms by bot id=8855624248
+2026-06-22 12:49:14,674 | INFO | aiogram.event | Update id=913508297 is handled. Duration 219 ms by bot id=8855624248
+2026-06-22 12:49:20,612 | INFO | aiogram.event | Update id=913508298 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:49:35,047 | INFO | aiogram.event | Update id=913508299 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:49:37,509 | INFO | aiogram.event | Update id=913508300 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:49:40,283 | INFO | aiogram.event | Update id=913508301 is handled. Duration 202 ms by bot id=8855624248
+2026-06-22 12:51:03,107 | INFO | aiogram.event | Update id=913508302 is handled. Duration 203 ms by bot id=8855624248
+2026-06-22 12:51:07,195 | INFO | aiogram.event | Update id=913508303 is handled. Duration 186 ms by bot id=8855624248
+2026-06-22 12:52:48,416 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 12:57:48 +05)" (scheduled at 2026-06-22 12:52:48.397473+05:00)
+2026-06-22 12:52:48,416 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 12:57:48 +05)" executed successfully
+2026-06-22 12:57:48,400 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 13:02:48 +05)" (scheduled at 2026-06-22 12:57:48.397473+05:00)
+2026-06-22 12:57:48,424 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 13:02:48 +05)" executed successfully
+2026-06-22 17:02:34,629 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-22 17:02:34,636 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-22 17:02:34,941 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:02:48 +05)" was missed by 0:04:46.543703
+2026-06-22 17:02:36,161 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:36,162 | WARNING | aiogram.dispatcher | Sleep for 1.330752 seconds and try again... (tryings = 1, bot id = 8855624248)
+2026-06-22 17:02:37,505 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:37,505 | WARNING | aiogram.dispatcher | Sleep for 1.601552 seconds and try again... (tryings = 2, bot id = 8855624248)
+2026-06-22 17:02:39,121 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:39,122 | WARNING | aiogram.dispatcher | Sleep for 2.104278 seconds and try again... (tryings = 3, bot id = 8855624248)
+2026-06-22 17:02:41,245 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:41,245 | WARNING | aiogram.dispatcher | Sleep for 2.537963 seconds and try again... (tryings = 4, bot id = 8855624248)
+2026-06-22 17:02:43,786 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:43,787 | WARNING | aiogram.dispatcher | Sleep for 3.184976 seconds and try again... (tryings = 5, bot id = 8855624248)
+2026-06-22 17:02:47,009 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:47,009 | WARNING | aiogram.dispatcher | Sleep for 4.221210 seconds and try again... (tryings = 6, bot id = 8855624248)
+2026-06-22 17:02:48,455 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:07:48 +05)" (scheduled at 2026-06-22 17:02:48.397473+05:00)
+2026-06-22 17:02:48,471 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:07:48 +05)" executed successfully
+2026-06-22 17:02:51,264 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:51,265 | WARNING | aiogram.dispatcher | Sleep for 5.022628 seconds and try again... (tryings = 7, bot id = 8855624248)
+2026-06-22 17:02:56,354 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:02:56,355 | WARNING | aiogram.dispatcher | Sleep for 5.072139 seconds and try again... (tryings = 8, bot id = 8855624248)
+2026-06-22 17:03:01,433 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:03:01,433 | WARNING | aiogram.dispatcher | Sleep for 5.125337 seconds and try again... (tryings = 9, bot id = 8855624248)
+2026-06-22 17:03:06,571 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:03:06,571 | WARNING | aiogram.dispatcher | Sleep for 4.859371 seconds and try again... (tryings = 10, bot id = 8855624248)
+2026-06-22 17:03:11,446 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:03:11,447 | WARNING | aiogram.dispatcher | Sleep for 5.113390 seconds and try again... (tryings = 11, bot id = 8855624248)
+2026-06-22 17:03:16,585 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-22 17:03:16,585 | WARNING | aiogram.dispatcher | Sleep for 4.983652 seconds and try again... (tryings = 12, bot id = 8855624248)
+2026-06-22 17:03:34,964 | INFO | aiogram.dispatcher | Connection established (tryings = 13, bot id = 8855624248)
+2026-06-22 17:07:48,434 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:12:48 +05)" (scheduled at 2026-06-22 17:07:48.397473+05:00)
+2026-06-22 17:07:48,439 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:12:48 +05)" executed successfully
+2026-06-22 17:18:00,044 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-22 17:18:00,044 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-22 17:18:00,056 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-22 17:22:48 +05)" was missed by 0:00:11.658795
+2026-06-22 17:18:12,141 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 18:39:13,061 | INFO | __main__ | ✅ Database initialized
+2026-06-23 18:39:13,272 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-23 18:39:13,274 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-23 18:39:13,275 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-23 18:39:13,275 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-23 18:39:14,133 | INFO | aiogram.dispatcher | Start polling
+2026-06-23 18:39:14,448 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-23 18:40:08,517 | INFO | aiogram.dispatcher | Polling stopped
+2026-06-23 18:40:08,519 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-06-23 18:40:08,519 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 18:40:08,778 | INFO | apscheduler.scheduler | Scheduler has been shut down
+2026-06-23 18:40:08,779 | INFO | aiogram.dispatcher | Polling stopped for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-23 18:40:16,856 | INFO | __main__ | ✅ Database initialized
+2026-06-23 18:40:17,534 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-23 18:40:17,537 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-23 18:40:17,537 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-23 18:40:17,537 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-23 18:40:18,052 | INFO | aiogram.dispatcher | Start polling
+2026-06-23 18:40:18,193 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-23 18:40:31,511 | INFO | aiogram.event | Update id=913508308 is handled. Duration 766 ms by bot id=8855624248
+2026-06-23 18:41:28,604 | INFO | aiogram.event | Update id=913508309 is handled. Duration 250 ms by bot id=8855624248
+2026-06-23 18:41:33,562 | INFO | aiogram.event | Update id=913508310 is handled. Duration 234 ms by bot id=8855624248
+2026-06-23 18:41:35,979 | INFO | aiogram.event | Update id=913508311 is handled. Duration 250 ms by bot id=8855624248
+2026-06-23 18:41:45,145 | INFO | aiogram.event | Update id=913508312 is handled. Duration 327 ms by bot id=8855624248
+2026-06-23 18:41:50,080 | INFO | aiogram.event | Update id=913508313 is handled. Duration 280 ms by bot id=8855624248
+2026-06-23 18:41:57,015 | INFO | aiogram.event | Update id=913508314 is handled. Duration 1438 ms by bot id=8855624248
+2026-06-23 18:42:01,613 | INFO | aiogram.event | Update id=913508315 is handled. Duration 421 ms by bot id=8855624248
+2026-06-23 18:42:07,260 | INFO | aiogram.event | Update id=913508316 is handled. Duration 266 ms by bot id=8855624248
+2026-06-23 18:42:20,965 | INFO | aiogram.event | Update id=913508317 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 18:45:17,553 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 18:50:17 +05)" (scheduled at 2026-06-23 18:45:17.534702+05:00)
+2026-06-23 18:45:17,553 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 18:50:17 +05)" executed successfully
+2026-06-23 18:50:17,551 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 18:55:17 +05)" (scheduled at 2026-06-23 18:50:17.534702+05:00)
+2026-06-23 18:50:17,551 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 18:55:17 +05)" executed successfully
+2026-06-23 18:55:17,550 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:00:17 +05)" (scheduled at 2026-06-23 18:55:17.534702+05:00)
+2026-06-23 18:55:17,550 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:00:17 +05)" executed successfully
+2026-06-23 19:02:02,166 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-23 19:02:02,166 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 19:02:02,166 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:05:17 +05)" was missed by 0:01:44.631923
+2026-06-23 19:02:13,870 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 19:05:17,543 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:10:17 +05)" (scheduled at 2026-06-23 19:05:17.534702+05:00)
+2026-06-23 19:05:17,543 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:10:17 +05)" executed successfully
+2026-06-23 19:10:46,785 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-23 19:10:46,785 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 19:10:46,785 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:15:17 +05)" was missed by 0:00:29.250838
+2026-06-23 19:11:01,840 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 19:27:15,723 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-23 19:27:15,723 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 19:27:15,723 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:30:17 +05)" was missed by 0:01:58.188323
+2026-06-23 19:27:28,572 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 19:30:17,567 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:35:17 +05)" (scheduled at 2026-06-23 19:30:17.534702+05:00)
+2026-06-23 19:30:17,600 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:35:17 +05)" executed successfully
+2026-06-23 19:35:17,540 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:40:17 +05)" (scheduled at 2026-06-23 19:35:17.534702+05:00)
+2026-06-23 19:35:17,604 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:40:17 +05)" executed successfully
+2026-06-23 19:40:17,547 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:45:17 +05)" (scheduled at 2026-06-23 19:40:17.534702+05:00)
+2026-06-23 19:40:17,605 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:45:17 +05)" executed successfully
+2026-06-23 19:45:17,548 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:50:17 +05)" (scheduled at 2026-06-23 19:45:17.534702+05:00)
+2026-06-23 19:45:17,548 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:50:17 +05)" executed successfully
+2026-06-23 19:50:05,848 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] The specified network name is no longer available
+2026-06-23 19:50:05,848 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 19:50:17,536 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:55:17 +05)" (scheduled at 2026-06-23 19:50:17.534702+05:00)
+2026-06-23 19:50:17,585 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 19:55:17 +05)" executed successfully
+2026-06-23 19:50:17,996 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 19:52:50,517 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-23 19:52:50,518 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 19:53:05,399 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 19:55:17,544 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:00:17 +05)" (scheduled at 2026-06-23 19:55:17.534702+05:00)
+2026-06-23 19:55:17,548 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:00:17 +05)" executed successfully
+2026-06-23 20:00:17,543 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:05:17 +05)" (scheduled at 2026-06-23 20:00:17.534702+05:00)
+2026-06-23 20:00:17,546 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:05:17 +05)" executed successfully
+2026-06-23 20:05:17,554 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:10:17 +05)" (scheduled at 2026-06-23 20:05:17.534702+05:00)
+2026-06-23 20:05:17,557 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:10:17 +05)" executed successfully
+2026-06-23 20:10:17,567 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:15:17 +05)" (scheduled at 2026-06-23 20:10:17.534702+05:00)
+2026-06-23 20:10:17,570 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:15:17 +05)" executed successfully
+2026-06-23 20:15:17,547 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:20:17 +05)" (scheduled at 2026-06-23 20:15:17.534702+05:00)
+2026-06-23 20:15:17,549 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:20:17 +05)" executed successfully
+2026-06-23 20:20:17,545 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:25:17 +05)" (scheduled at 2026-06-23 20:20:17.534702+05:00)
+2026-06-23 20:20:17,547 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:25:17 +05)" executed successfully
+2026-06-23 20:25:17,540 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:30:17 +05)" (scheduled at 2026-06-23 20:25:17.534702+05:00)
+2026-06-23 20:25:17,542 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:30:17 +05)" executed successfully
+2026-06-23 20:30:17,549 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:35:17 +05)" (scheduled at 2026-06-23 20:30:17.534702+05:00)
+2026-06-23 20:30:17,555 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:35:17 +05)" executed successfully
+2026-06-23 20:35:17,543 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:40:17 +05)" (scheduled at 2026-06-23 20:35:17.534702+05:00)
+2026-06-23 20:35:17,549 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:40:17 +05)" executed successfully
+2026-06-23 20:40:17,546 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:45:17 +05)" (scheduled at 2026-06-23 20:40:17.534702+05:00)
+2026-06-23 20:40:17,548 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:45:17 +05)" executed successfully
+2026-06-23 20:45:17,546 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:50:17 +05)" (scheduled at 2026-06-23 20:45:17.534702+05:00)
+2026-06-23 20:45:17,551 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:50:17 +05)" executed successfully
+2026-06-23 20:50:17,541 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:55:17 +05)" (scheduled at 2026-06-23 20:50:17.534702+05:00)
+2026-06-23 20:50:17,542 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 20:55:17 +05)" executed successfully
+2026-06-23 20:55:17,554 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:00:17 +05)" (scheduled at 2026-06-23 20:55:17.534702+05:00)
+2026-06-23 20:55:17,560 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:00:17 +05)" executed successfully
+2026-06-23 21:00:17,542 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:05:17 +05)" (scheduled at 2026-06-23 21:00:17.534702+05:00)
+2026-06-23 21:00:17,544 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:05:17 +05)" executed successfully
+2026-06-23 21:05:17,544 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:10:17 +05)" (scheduled at 2026-06-23 21:05:17.534702+05:00)
+2026-06-23 21:05:17,547 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:10:17 +05)" executed successfully
+2026-06-23 21:10:17,537 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:15:17 +05)" (scheduled at 2026-06-23 21:10:17.534702+05:00)
+2026-06-23 21:10:17,539 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:15:17 +05)" executed successfully
+2026-06-23 21:15:17,555 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:20:17 +05)" (scheduled at 2026-06-23 21:15:17.534702+05:00)
+2026-06-23 21:15:17,556 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:20:17 +05)" executed successfully
+2026-06-23 21:16:10,069 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-23 21:16:10,069 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 21:16:21,775 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-23 21:20:17,552 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:25:17 +05)" (scheduled at 2026-06-23 21:20:17.534702+05:00)
+2026-06-23 21:20:17,553 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:25:17 +05)" executed successfully
+2026-06-23 21:25:17,538 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:30:17 +05)" (scheduled at 2026-06-23 21:25:17.534702+05:00)
+2026-06-23 21:25:17,539 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:30:17 +05)" executed successfully
+2026-06-23 21:30:17,556 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:35:17 +05)" (scheduled at 2026-06-23 21:30:17.534702+05:00)
+2026-06-23 21:30:17,557 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:35:17 +05)" executed successfully
+2026-06-23 21:35:17,546 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:40:17 +05)" (scheduled at 2026-06-23 21:35:17.534702+05:00)
+2026-06-23 21:35:17,549 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:40:17 +05)" executed successfully
+2026-06-23 21:40:17,548 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:45:17 +05)" (scheduled at 2026-06-23 21:40:17.534702+05:00)
+2026-06-23 21:40:17,549 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:45:17 +05)" executed successfully
+2026-06-23 21:42:24,893 | INFO | aiogram.dispatcher | Polling stopped
+2026-06-23 21:42:24,902 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-06-23 21:42:24,902 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-23 21:42:25,164 | INFO | apscheduler.scheduler | Scheduler has been shut down
+2026-06-23 21:42:25,171 | INFO | aiogram.dispatcher | Polling stopped for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-23 21:42:42,039 | INFO | __main__ | ✅ Database initialized
+2026-06-23 21:42:42,263 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-23 21:42:42,264 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-23 21:42:42,265 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-23 21:42:42,265 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-23 21:42:43,096 | INFO | aiogram.dispatcher | Start polling
+2026-06-23 21:42:43,301 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-23 21:42:56,001 | INFO | aiogram.event | Update id=913508318 is handled. Duration 608 ms by bot id=8855624248
+2026-06-23 21:43:08,082 | INFO | aiogram.event | Update id=913508319 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:43:13,917 | INFO | aiogram.event | Update id=913508320 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:43:17,811 | INFO | aiogram.event | Update id=913508321 is handled. Duration 313 ms by bot id=8855624248
+2026-06-23 21:43:20,573 | INFO | aiogram.event | Update id=913508322 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:43:22,946 | INFO | aiogram.event | Update id=913508323 is handled. Duration 219 ms by bot id=8855624248
+2026-06-23 21:43:29,590 | INFO | aiogram.event | Update id=913508324 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:43:39,108 | INFO | aiogram.event | Update id=913508325 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:43:42,590 | INFO | aiogram.event | Update id=913508326 is handled. Duration 313 ms by bot id=8855624248
+2026-06-23 21:43:45,049 | INFO | aiogram.event | Update id=913508327 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:43:48,234 | INFO | aiogram.event | Update id=913508328 is handled. Duration 311 ms by bot id=8855624248
+2026-06-23 21:43:50,697 | INFO | aiogram.event | Update id=913508329 is handled. Duration 219 ms by bot id=8855624248
+2026-06-23 21:43:53,651 | INFO | aiogram.event | Update id=913508330 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:43:56,722 | INFO | aiogram.event | Update id=913508331 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:43:59,187 | INFO | aiogram.event | Update id=913508332 is handled. Duration 313 ms by bot id=8855624248
+2026-06-23 21:44:04,101 | INFO | aiogram.event | Update id=913508333 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:44:14,540 | INFO | aiogram.event | Update id=913508334 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:44:22,013 | INFO | aiogram.event | Update id=913508335 is handled. Duration 203 ms by bot id=8855624248
+2026-06-23 21:44:27,081 | INFO | aiogram.event | Update id=913508336 is handled. Duration 250 ms by bot id=8855624248
+2026-06-23 21:44:31,028 | INFO | aiogram.event | Update id=913508337 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:44:34,714 | INFO | aiogram.event | Update id=913508338 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:44:51,099 | INFO | aiogram.event | Update id=913508339 is handled. Duration 217 ms by bot id=8855624248
+2026-06-23 21:44:58,779 | INFO | aiogram.event | Update id=913508340 is handled. Duration 311 ms by bot id=8855624248
+2026-06-23 21:45:01,032 | INFO | aiogram.event | Update id=913508341 is handled. Duration 202 ms by bot id=8855624248
+2026-06-23 21:45:09,335 | INFO | aiogram.event | Update id=913508342 is handled. Duration 219 ms by bot id=8855624248
+2026-06-23 21:47:42,266 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:52:42 +05)" (scheduled at 2026-06-23 21:47:42.263792+05:00)
+2026-06-23 21:47:42,271 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:52:42 +05)" executed successfully
+2026-06-23 21:52:42,274 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:57:42 +05)" (scheduled at 2026-06-23 21:52:42.263792+05:00)
+2026-06-23 21:52:42,276 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 21:57:42 +05)" executed successfully
+2026-06-23 21:57:42,287 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 22:02:42 +05)" (scheduled at 2026-06-23 21:57:42.263792+05:00)
+2026-06-23 21:57:42,290 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 22:02:42 +05)" executed successfully
+2026-06-23 22:02:42,281 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 22:07:42 +05)" (scheduled at 2026-06-23 22:02:42.263792+05:00)
+2026-06-23 22:02:42,343 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-23 22:07:42 +05)" executed successfully
+2026-06-24 18:11:40,243 | INFO | __main__ | ✅ Database initialized
+2026-06-24 18:11:40,469 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-24 18:11:40,471 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-24 18:11:40,471 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-24 18:11:40,471 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-24 18:11:41,244 | INFO | aiogram.dispatcher | Start polling
+2026-06-24 18:11:41,451 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-24 18:16:40,491 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:21:40 +05)" (scheduled at 2026-06-24 18:16:40.469746+05:00)
+2026-06-24 18:16:40,496 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:21:40 +05)" executed successfully
+2026-06-24 18:21:40,477 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:26:40 +05)" (scheduled at 2026-06-24 18:21:40.469746+05:00)
+2026-06-24 18:21:40,479 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:26:40 +05)" executed successfully
+2026-06-24 18:26:40,479 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:31:40 +05)" (scheduled at 2026-06-24 18:26:40.469746+05:00)
+2026-06-24 18:26:40,480 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:31:40 +05)" executed successfully
+2026-06-24 18:31:40,482 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:36:40 +05)" (scheduled at 2026-06-24 18:31:40.469746+05:00)
+2026-06-24 18:31:40,484 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:36:40 +05)" executed successfully
+2026-06-24 18:36:40,486 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:41:40 +05)" (scheduled at 2026-06-24 18:36:40.469746+05:00)
+2026-06-24 18:36:40,488 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:41:40 +05)" executed successfully
+2026-06-24 18:41:40,479 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:46:40 +05)" (scheduled at 2026-06-24 18:41:40.469746+05:00)
+2026-06-24 18:41:40,485 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:46:40 +05)" executed successfully
+2026-06-24 18:46:40,496 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:51:40 +05)" (scheduled at 2026-06-24 18:46:40.469746+05:00)
+2026-06-24 18:46:40,499 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:51:40 +05)" executed successfully
+2026-06-24 18:47:11,198 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-06-24 18:47:11,205 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-24 18:47:22,968 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-24 18:51:40,482 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:56:40 +05)" (scheduled at 2026-06-24 18:51:40.469746+05:00)
+2026-06-24 18:51:40,487 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 18:56:40 +05)" executed successfully
+2026-06-24 18:56:40,482 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:01:40 +05)" (scheduled at 2026-06-24 18:56:40.469746+05:00)
+2026-06-24 18:56:40,489 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:01:40 +05)" executed successfully
+2026-06-24 19:01:40,483 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:06:40 +05)" (scheduled at 2026-06-24 19:01:40.469746+05:00)
+2026-06-24 19:01:40,489 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:06:40 +05)" executed successfully
+2026-06-24 19:06:40,475 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:11:40 +05)" (scheduled at 2026-06-24 19:06:40.469746+05:00)
+2026-06-24 19:06:40,522 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:11:40 +05)" executed successfully
+2026-06-24 19:16:35,224 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-24 19:16:35,225 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-24 19:16:35,225 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:16:40 +05)" was missed by 0:04:54.755802
+2026-06-24 19:16:36,255 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:36,255 | WARNING | aiogram.dispatcher | Sleep for 1.387425 seconds and try again... (tryings = 1, bot id = 8855624248)
+2026-06-24 19:16:37,650 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:37,650 | WARNING | aiogram.dispatcher | Sleep for 1.737279 seconds and try again... (tryings = 2, bot id = 8855624248)
+2026-06-24 19:16:39,400 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:39,401 | WARNING | aiogram.dispatcher | Sleep for 2.188932 seconds and try again... (tryings = 3, bot id = 8855624248)
+2026-06-24 19:16:40,476 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:21:40 +05)" (scheduled at 2026-06-24 19:16:40.469746+05:00)
+2026-06-24 19:16:40,483 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:21:40 +05)" executed successfully
+2026-06-24 19:16:41,669 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:41,669 | WARNING | aiogram.dispatcher | Sleep for 2.625369 seconds and try again... (tryings = 4, bot id = 8855624248)
+2026-06-24 19:16:44,306 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:44,306 | WARNING | aiogram.dispatcher | Sleep for 3.562068 seconds and try again... (tryings = 5, bot id = 8855624248)
+2026-06-24 19:16:47,873 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:47,873 | WARNING | aiogram.dispatcher | Sleep for 4.607137 seconds and try again... (tryings = 6, bot id = 8855624248)
+2026-06-24 19:16:52,496 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:52,496 | WARNING | aiogram.dispatcher | Sleep for 4.974402 seconds and try again... (tryings = 7, bot id = 8855624248)
+2026-06-24 19:16:57,477 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:16:57,477 | WARNING | aiogram.dispatcher | Sleep for 5.071993 seconds and try again... (tryings = 8, bot id = 8855624248)
+2026-06-24 19:17:02,559 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:02,559 | WARNING | aiogram.dispatcher | Sleep for 5.227402 seconds and try again... (tryings = 9, bot id = 8855624248)
+2026-06-24 19:17:07,799 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:07,799 | WARNING | aiogram.dispatcher | Sleep for 5.118380 seconds and try again... (tryings = 10, bot id = 8855624248)
+2026-06-24 19:17:12,935 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:12,935 | WARNING | aiogram.dispatcher | Sleep for 4.805420 seconds and try again... (tryings = 11, bot id = 8855624248)
+2026-06-24 19:17:17,755 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:17,755 | WARNING | aiogram.dispatcher | Sleep for 5.007034 seconds and try again... (tryings = 12, bot id = 8855624248)
+2026-06-24 19:17:22,773 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:22,773 | WARNING | aiogram.dispatcher | Sleep for 5.052653 seconds and try again... (tryings = 13, bot id = 8855624248)
+2026-06-24 19:17:27,834 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:27,835 | WARNING | aiogram.dispatcher | Sleep for 5.075990 seconds and try again... (tryings = 14, bot id = 8855624248)
+2026-06-24 19:17:32,921 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:32,921 | WARNING | aiogram.dispatcher | Sleep for 5.034473 seconds and try again... (tryings = 15, bot id = 8855624248)
+2026-06-24 19:17:37,969 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:37,969 | WARNING | aiogram.dispatcher | Sleep for 4.906905 seconds and try again... (tryings = 16, bot id = 8855624248)
+2026-06-24 19:17:42,886 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:42,886 | WARNING | aiogram.dispatcher | Sleep for 5.128837 seconds and try again... (tryings = 17, bot id = 8855624248)
+2026-06-24 19:17:48,023 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:48,024 | WARNING | aiogram.dispatcher | Sleep for 4.918439 seconds and try again... (tryings = 18, bot id = 8855624248)
+2026-06-24 19:17:52,953 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:52,953 | WARNING | aiogram.dispatcher | Sleep for 4.992190 seconds and try again... (tryings = 19, bot id = 8855624248)
+2026-06-24 19:17:57,959 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:17:57,959 | WARNING | aiogram.dispatcher | Sleep for 4.864057 seconds and try again... (tryings = 20, bot id = 8855624248)
+2026-06-24 19:18:02,827 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:02,827 | WARNING | aiogram.dispatcher | Sleep for 5.120296 seconds and try again... (tryings = 21, bot id = 8855624248)
+2026-06-24 19:18:07,960 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:07,960 | WARNING | aiogram.dispatcher | Sleep for 5.033437 seconds and try again... (tryings = 22, bot id = 8855624248)
+2026-06-24 19:18:13,006 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:13,006 | WARNING | aiogram.dispatcher | Sleep for 4.829858 seconds and try again... (tryings = 23, bot id = 8855624248)
+2026-06-24 19:18:17,838 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:17,838 | WARNING | aiogram.dispatcher | Sleep for 4.779291 seconds and try again... (tryings = 24, bot id = 8855624248)
+2026-06-24 19:18:22,631 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:22,631 | WARNING | aiogram.dispatcher | Sleep for 5.042165 seconds and try again... (tryings = 25, bot id = 8855624248)
+2026-06-24 19:18:27,682 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:27,682 | WARNING | aiogram.dispatcher | Sleep for 5.018115 seconds and try again... (tryings = 26, bot id = 8855624248)
+2026-06-24 19:18:32,717 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:32,717 | WARNING | aiogram.dispatcher | Sleep for 4.870075 seconds and try again... (tryings = 27, bot id = 8855624248)
+2026-06-24 19:18:37,604 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:37,604 | WARNING | aiogram.dispatcher | Sleep for 4.868398 seconds and try again... (tryings = 28, bot id = 8855624248)
+2026-06-24 19:18:42,484 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:42,484 | WARNING | aiogram.dispatcher | Sleep for 5.049025 seconds and try again... (tryings = 29, bot id = 8855624248)
+2026-06-24 19:18:47,543 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:47,543 | WARNING | aiogram.dispatcher | Sleep for 5.092442 seconds and try again... (tryings = 30, bot id = 8855624248)
+2026-06-24 19:18:52,647 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:52,647 | WARNING | aiogram.dispatcher | Sleep for 5.121182 seconds and try again... (tryings = 31, bot id = 8855624248)
+2026-06-24 19:18:57,781 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:18:57,781 | WARNING | aiogram.dispatcher | Sleep for 5.293014 seconds and try again... (tryings = 32, bot id = 8855624248)
+2026-06-24 19:19:03,078 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:03,078 | WARNING | aiogram.dispatcher | Sleep for 4.896373 seconds and try again... (tryings = 33, bot id = 8855624248)
+2026-06-24 19:19:07,977 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:07,978 | WARNING | aiogram.dispatcher | Sleep for 5.005623 seconds and try again... (tryings = 34, bot id = 8855624248)
+2026-06-24 19:19:12,997 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:12,997 | WARNING | aiogram.dispatcher | Sleep for 4.933515 seconds and try again... (tryings = 35, bot id = 8855624248)
+2026-06-24 19:19:17,941 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:17,941 | WARNING | aiogram.dispatcher | Sleep for 4.920999 seconds and try again... (tryings = 36, bot id = 8855624248)
+2026-06-24 19:19:22,865 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:22,866 | WARNING | aiogram.dispatcher | Sleep for 5.186600 seconds and try again... (tryings = 37, bot id = 8855624248)
+2026-06-24 19:19:28,057 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:28,057 | WARNING | aiogram.dispatcher | Sleep for 4.965721 seconds and try again... (tryings = 38, bot id = 8855624248)
+2026-06-24 19:19:33,028 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:33,028 | WARNING | aiogram.dispatcher | Sleep for 4.993337 seconds and try again... (tryings = 39, bot id = 8855624248)
+2026-06-24 19:19:38,031 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:38,031 | WARNING | aiogram.dispatcher | Sleep for 4.950103 seconds and try again... (tryings = 40, bot id = 8855624248)
+2026-06-24 19:19:42,985 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:42,985 | WARNING | aiogram.dispatcher | Sleep for 4.899109 seconds and try again... (tryings = 41, bot id = 8855624248)
+2026-06-24 19:19:47,894 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:47,894 | WARNING | aiogram.dispatcher | Sleep for 4.945831 seconds and try again... (tryings = 42, bot id = 8855624248)
+2026-06-24 19:19:52,847 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:52,847 | WARNING | aiogram.dispatcher | Sleep for 5.138139 seconds and try again... (tryings = 43, bot id = 8855624248)
+2026-06-24 19:19:58,000 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:19:58,000 | WARNING | aiogram.dispatcher | Sleep for 4.876009 seconds and try again... (tryings = 44, bot id = 8855624248)
+2026-06-24 19:20:02,886 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:02,886 | WARNING | aiogram.dispatcher | Sleep for 4.991508 seconds and try again... (tryings = 45, bot id = 8855624248)
+2026-06-24 19:20:07,881 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:07,882 | WARNING | aiogram.dispatcher | Sleep for 4.952426 seconds and try again... (tryings = 46, bot id = 8855624248)
+2026-06-24 19:20:12,845 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:12,845 | WARNING | aiogram.dispatcher | Sleep for 5.049477 seconds and try again... (tryings = 47, bot id = 8855624248)
+2026-06-24 19:20:17,899 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:17,899 | WARNING | aiogram.dispatcher | Sleep for 4.908308 seconds and try again... (tryings = 48, bot id = 8855624248)
+2026-06-24 19:20:22,814 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:22,814 | WARNING | aiogram.dispatcher | Sleep for 5.018975 seconds and try again... (tryings = 49, bot id = 8855624248)
+2026-06-24 19:20:27,838 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:27,838 | WARNING | aiogram.dispatcher | Sleep for 4.936075 seconds and try again... (tryings = 50, bot id = 8855624248)
+2026-06-24 19:20:32,777 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:32,777 | WARNING | aiogram.dispatcher | Sleep for 5.094387 seconds and try again... (tryings = 51, bot id = 8855624248)
+2026-06-24 19:20:37,877 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:37,877 | WARNING | aiogram.dispatcher | Sleep for 5.010775 seconds and try again... (tryings = 52, bot id = 8855624248)
+2026-06-24 19:20:42,890 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:42,890 | WARNING | aiogram.dispatcher | Sleep for 5.025475 seconds and try again... (tryings = 53, bot id = 8855624248)
+2026-06-24 19:20:47,926 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:47,926 | WARNING | aiogram.dispatcher | Sleep for 5.115345 seconds and try again... (tryings = 54, bot id = 8855624248)
+2026-06-24 19:20:53,053 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:53,053 | WARNING | aiogram.dispatcher | Sleep for 4.864962 seconds and try again... (tryings = 55, bot id = 8855624248)
+2026-06-24 19:20:57,930 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:20:57,930 | WARNING | aiogram.dispatcher | Sleep for 4.920547 seconds and try again... (tryings = 56, bot id = 8855624248)
+2026-06-24 19:21:02,863 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:02,863 | WARNING | aiogram.dispatcher | Sleep for 4.843717 seconds and try again... (tryings = 57, bot id = 8855624248)
+2026-06-24 19:21:07,721 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:07,721 | WARNING | aiogram.dispatcher | Sleep for 5.267019 seconds and try again... (tryings = 58, bot id = 8855624248)
+2026-06-24 19:21:12,994 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:12,995 | WARNING | aiogram.dispatcher | Sleep for 4.898041 seconds and try again... (tryings = 59, bot id = 8855624248)
+2026-06-24 19:21:17,896 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:17,896 | WARNING | aiogram.dispatcher | Sleep for 4.882523 seconds and try again... (tryings = 60, bot id = 8855624248)
+2026-06-24 19:21:22,785 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:22,786 | WARNING | aiogram.dispatcher | Sleep for 4.974253 seconds and try again... (tryings = 61, bot id = 8855624248)
+2026-06-24 19:21:27,776 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:27,776 | WARNING | aiogram.dispatcher | Sleep for 4.964894 seconds and try again... (tryings = 62, bot id = 8855624248)
+2026-06-24 19:21:32,754 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:32,755 | WARNING | aiogram.dispatcher | Sleep for 4.974082 seconds and try again... (tryings = 63, bot id = 8855624248)
+2026-06-24 19:21:37,744 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:37,744 | WARNING | aiogram.dispatcher | Sleep for 4.914921 seconds and try again... (tryings = 64, bot id = 8855624248)
+2026-06-24 19:21:40,479 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:26:40 +05)" (scheduled at 2026-06-24 19:21:40.469746+05:00)
+2026-06-24 19:21:40,483 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:26:40 +05)" executed successfully
+2026-06-24 19:21:42,675 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:42,675 | WARNING | aiogram.dispatcher | Sleep for 5.036875 seconds and try again... (tryings = 65, bot id = 8855624248)
+2026-06-24 19:21:47,724 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:47,724 | WARNING | aiogram.dispatcher | Sleep for 4.830505 seconds and try again... (tryings = 66, bot id = 8855624248)
+2026-06-24 19:21:52,558 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:52,558 | WARNING | aiogram.dispatcher | Sleep for 4.978927 seconds and try again... (tryings = 67, bot id = 8855624248)
+2026-06-24 19:21:57,545 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:21:57,546 | WARNING | aiogram.dispatcher | Sleep for 5.041777 seconds and try again... (tryings = 68, bot id = 8855624248)
+2026-06-24 19:22:02,596 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:02,596 | WARNING | aiogram.dispatcher | Sleep for 5.062593 seconds and try again... (tryings = 69, bot id = 8855624248)
+2026-06-24 19:22:07,662 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:07,662 | WARNING | aiogram.dispatcher | Sleep for 4.960638 seconds and try again... (tryings = 70, bot id = 8855624248)
+2026-06-24 19:22:12,637 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:12,637 | WARNING | aiogram.dispatcher | Sleep for 4.890056 seconds and try again... (tryings = 71, bot id = 8855624248)
+2026-06-24 19:22:17,533 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:17,533 | WARNING | aiogram.dispatcher | Sleep for 4.909419 seconds and try again... (tryings = 72, bot id = 8855624248)
+2026-06-24 19:22:22,448 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:22,448 | WARNING | aiogram.dispatcher | Sleep for 5.022837 seconds and try again... (tryings = 73, bot id = 8855624248)
+2026-06-24 19:22:27,475 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:27,475 | WARNING | aiogram.dispatcher | Sleep for 5.058498 seconds and try again... (tryings = 74, bot id = 8855624248)
+2026-06-24 19:22:32,548 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:32,548 | WARNING | aiogram.dispatcher | Sleep for 5.014693 seconds and try again... (tryings = 75, bot id = 8855624248)
+2026-06-24 19:22:37,579 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:37,579 | WARNING | aiogram.dispatcher | Sleep for 5.049752 seconds and try again... (tryings = 76, bot id = 8855624248)
+2026-06-24 19:22:42,641 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:42,641 | WARNING | aiogram.dispatcher | Sleep for 5.078201 seconds and try again... (tryings = 77, bot id = 8855624248)
+2026-06-24 19:22:47,728 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:47,728 | WARNING | aiogram.dispatcher | Sleep for 5.087835 seconds and try again... (tryings = 78, bot id = 8855624248)
+2026-06-24 19:22:52,832 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:52,832 | WARNING | aiogram.dispatcher | Sleep for 5.152641 seconds and try again... (tryings = 79, bot id = 8855624248)
+2026-06-24 19:22:57,991 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:22:57,991 | WARNING | aiogram.dispatcher | Sleep for 4.886486 seconds and try again... (tryings = 80, bot id = 8855624248)
+2026-06-24 19:23:02,888 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:23:02,888 | WARNING | aiogram.dispatcher | Sleep for 5.175272 seconds and try again... (tryings = 81, bot id = 8855624248)
+2026-06-24 19:24:18,741 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:18,742 | WARNING | aiogram.dispatcher | Sleep for 5.004010 seconds and try again... (tryings = 82, bot id = 8855624248)
+2026-06-24 19:24:23,755 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:23,755 | WARNING | aiogram.dispatcher | Sleep for 4.828122 seconds and try again... (tryings = 83, bot id = 8855624248)
+2026-06-24 19:24:28,590 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:28,590 | WARNING | aiogram.dispatcher | Sleep for 4.878848 seconds and try again... (tryings = 84, bot id = 8855624248)
+2026-06-24 19:24:33,481 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:33,481 | WARNING | aiogram.dispatcher | Sleep for 5.020969 seconds and try again... (tryings = 85, bot id = 8855624248)
+2026-06-24 19:24:38,509 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:38,509 | WARNING | aiogram.dispatcher | Sleep for 4.924392 seconds and try again... (tryings = 86, bot id = 8855624248)
+2026-06-24 19:24:43,449 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:43,450 | WARNING | aiogram.dispatcher | Sleep for 5.044520 seconds and try again... (tryings = 87, bot id = 8855624248)
+2026-06-24 19:24:48,511 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:48,511 | WARNING | aiogram.dispatcher | Sleep for 5.008471 seconds and try again... (tryings = 88, bot id = 8855624248)
+2026-06-24 19:24:53,525 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:53,525 | WARNING | aiogram.dispatcher | Sleep for 5.145888 seconds and try again... (tryings = 89, bot id = 8855624248)
+2026-06-24 19:24:58,685 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:24:58,685 | WARNING | aiogram.dispatcher | Sleep for 4.941070 seconds and try again... (tryings = 90, bot id = 8855624248)
+2026-06-24 19:25:03,627 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:03,627 | WARNING | aiogram.dispatcher | Sleep for 4.946365 seconds and try again... (tryings = 91, bot id = 8855624248)
+2026-06-24 19:25:08,586 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:08,586 | WARNING | aiogram.dispatcher | Sleep for 4.909291 seconds and try again... (tryings = 92, bot id = 8855624248)
+2026-06-24 19:25:13,501 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:13,501 | WARNING | aiogram.dispatcher | Sleep for 4.839501 seconds and try again... (tryings = 93, bot id = 8855624248)
+2026-06-24 19:25:18,348 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:18,348 | WARNING | aiogram.dispatcher | Sleep for 5.033091 seconds and try again... (tryings = 94, bot id = 8855624248)
+2026-06-24 19:25:23,411 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:23,411 | WARNING | aiogram.dispatcher | Sleep for 4.990838 seconds and try again... (tryings = 95, bot id = 8855624248)
+2026-06-24 19:25:28,403 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:28,403 | WARNING | aiogram.dispatcher | Sleep for 4.891563 seconds and try again... (tryings = 96, bot id = 8855624248)
+2026-06-24 19:25:33,301 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:33,301 | WARNING | aiogram.dispatcher | Sleep for 4.914310 seconds and try again... (tryings = 97, bot id = 8855624248)
+2026-06-24 19:25:38,225 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:38,225 | WARNING | aiogram.dispatcher | Sleep for 5.191161 seconds and try again... (tryings = 98, bot id = 8855624248)
+2026-06-24 19:25:43,418 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:43,418 | WARNING | aiogram.dispatcher | Sleep for 5.001735 seconds and try again... (tryings = 99, bot id = 8855624248)
+2026-06-24 19:25:48,448 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:48,448 | WARNING | aiogram.dispatcher | Sleep for 4.867104 seconds and try again... (tryings = 100, bot id = 8855624248)
+2026-06-24 19:25:53,327 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:53,327 | WARNING | aiogram.dispatcher | Sleep for 5.074722 seconds and try again... (tryings = 101, bot id = 8855624248)
+2026-06-24 19:25:58,417 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:25:58,417 | WARNING | aiogram.dispatcher | Sleep for 4.955920 seconds and try again... (tryings = 102, bot id = 8855624248)
+2026-06-24 19:26:03,377 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:03,377 | WARNING | aiogram.dispatcher | Sleep for 5.011066 seconds and try again... (tryings = 103, bot id = 8855624248)
+2026-06-24 19:26:08,391 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:08,391 | WARNING | aiogram.dispatcher | Sleep for 4.958450 seconds and try again... (tryings = 104, bot id = 8855624248)
+2026-06-24 19:26:13,354 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:13,354 | WARNING | aiogram.dispatcher | Sleep for 5.226790 seconds and try again... (tryings = 105, bot id = 8855624248)
+2026-06-24 19:26:18,591 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:18,591 | WARNING | aiogram.dispatcher | Sleep for 5.075162 seconds and try again... (tryings = 106, bot id = 8855624248)
+2026-06-24 19:26:23,675 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:23,675 | WARNING | aiogram.dispatcher | Sleep for 4.914360 seconds and try again... (tryings = 107, bot id = 8855624248)
+2026-06-24 19:26:28,627 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:28,627 | WARNING | aiogram.dispatcher | Sleep for 4.782875 seconds and try again... (tryings = 108, bot id = 8855624248)
+2026-06-24 19:26:33,416 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:33,416 | WARNING | aiogram.dispatcher | Sleep for 4.875632 seconds and try again... (tryings = 109, bot id = 8855624248)
+2026-06-24 19:26:38,303 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:38,303 | WARNING | aiogram.dispatcher | Sleep for 5.060068 seconds and try again... (tryings = 110, bot id = 8855624248)
+2026-06-24 19:26:40,480 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:31:40 +05)" (scheduled at 2026-06-24 19:26:40.469746+05:00)
+2026-06-24 19:26:40,506 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 19:31:40 +05)" executed successfully
+2026-06-24 19:26:43,366 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:43,366 | WARNING | aiogram.dispatcher | Sleep for 4.898861 seconds and try again... (tryings = 111, bot id = 8855624248)
+2026-06-24 19:26:48,268 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:48,268 | WARNING | aiogram.dispatcher | Sleep for 4.922198 seconds and try again... (tryings = 112, bot id = 8855624248)
+2026-06-24 19:26:53,224 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:53,224 | WARNING | aiogram.dispatcher | Sleep for 4.840238 seconds and try again... (tryings = 113, bot id = 8855624248)
+2026-06-24 19:26:58,071 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:26:58,071 | WARNING | aiogram.dispatcher | Sleep for 4.929489 seconds and try again... (tryings = 114, bot id = 8855624248)
+2026-06-24 19:27:03,007 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:03,007 | WARNING | aiogram.dispatcher | Sleep for 5.112804 seconds and try again... (tryings = 115, bot id = 8855624248)
+2026-06-24 19:27:08,131 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:08,131 | WARNING | aiogram.dispatcher | Sleep for 4.969533 seconds and try again... (tryings = 116, bot id = 8855624248)
+2026-06-24 19:27:13,111 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:13,111 | WARNING | aiogram.dispatcher | Sleep for 5.203369 seconds and try again... (tryings = 117, bot id = 8855624248)
+2026-06-24 19:27:18,320 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:18,320 | WARNING | aiogram.dispatcher | Sleep for 5.063705 seconds and try again... (tryings = 118, bot id = 8855624248)
+2026-06-24 19:27:23,391 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:23,391 | WARNING | aiogram.dispatcher | Sleep for 5.000621 seconds and try again... (tryings = 119, bot id = 8855624248)
+2026-06-24 19:27:28,399 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:28,399 | WARNING | aiogram.dispatcher | Sleep for 5.135127 seconds and try again... (tryings = 120, bot id = 8855624248)
+2026-06-24 19:27:33,543 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:33,543 | WARNING | aiogram.dispatcher | Sleep for 4.883835 seconds and try again... (tryings = 121, bot id = 8855624248)
+2026-06-24 19:27:38,429 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:38,429 | WARNING | aiogram.dispatcher | Sleep for 5.113958 seconds and try again... (tryings = 122, bot id = 8855624248)
+2026-06-24 19:27:43,544 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:43,544 | WARNING | aiogram.dispatcher | Sleep for 4.977979 seconds and try again... (tryings = 123, bot id = 8855624248)
+2026-06-24 19:27:48,528 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 19:27:48,528 | WARNING | aiogram.dispatcher | Sleep for 5.145784 seconds and try again... (tryings = 124, bot id = 8855624248)
+2026-06-24 23:47:05,746 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-24 23:51:40 +05)" was missed by 0:00:25.276866
+2026-06-24 23:47:05,768 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 23:47:05,768 | WARNING | aiogram.dispatcher | Sleep for 5.005290 seconds and try again... (tryings = 125, bot id = 8855624248)
+2026-06-24 23:47:10,777 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-24 23:47:10,777 | WARNING | aiogram.dispatcher | Sleep for 5.084102 seconds and try again... (tryings = 126, bot id = 8855624248)
+2026-06-25 10:57:56,393 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:01:40 +05)" was missed by 0:01:15.923284
+2026-06-25 10:57:56,401 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:57:56,401 | WARNING | aiogram.dispatcher | Sleep for 5.038806 seconds and try again... (tryings = 127, bot id = 8855624248)
+2026-06-25 10:58:01,444 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:01,444 | WARNING | aiogram.dispatcher | Sleep for 5.030534 seconds and try again... (tryings = 128, bot id = 8855624248)
+2026-06-25 10:58:06,481 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:06,481 | WARNING | aiogram.dispatcher | Sleep for 5.095097 seconds and try again... (tryings = 129, bot id = 8855624248)
+2026-06-25 10:58:11,587 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:11,587 | WARNING | aiogram.dispatcher | Sleep for 4.943105 seconds and try again... (tryings = 130, bot id = 8855624248)
+2026-06-25 10:58:16,537 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:16,537 | WARNING | aiogram.dispatcher | Sleep for 5.130170 seconds and try again... (tryings = 131, bot id = 8855624248)
+2026-06-25 10:58:21,680 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:21,680 | WARNING | aiogram.dispatcher | Sleep for 4.934107 seconds and try again... (tryings = 132, bot id = 8855624248)
+2026-06-25 10:58:26,617 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:26,617 | WARNING | aiogram.dispatcher | Sleep for 5.247526 seconds and try again... (tryings = 133, bot id = 8855624248)
+2026-06-25 10:58:31,869 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:31,872 | WARNING | aiogram.dispatcher | Sleep for 5.028085 seconds and try again... (tryings = 134, bot id = 8855624248)
+2026-06-25 10:58:36,909 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:36,909 | WARNING | aiogram.dispatcher | Sleep for 4.995447 seconds and try again... (tryings = 135, bot id = 8855624248)
+2026-06-25 10:58:41,917 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:41,917 | WARNING | aiogram.dispatcher | Sleep for 5.002641 seconds and try again... (tryings = 136, bot id = 8855624248)
+2026-06-25 10:58:46,984 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:46,984 | WARNING | aiogram.dispatcher | Sleep for 4.981349 seconds and try again... (tryings = 137, bot id = 8855624248)
+2026-06-25 10:58:51,967 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:51,967 | WARNING | aiogram.dispatcher | Sleep for 5.142675 seconds and try again... (tryings = 138, bot id = 8855624248)
+2026-06-25 10:58:57,119 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-06-25 10:58:57,119 | WARNING | aiogram.dispatcher | Sleep for 5.113046 seconds and try again... (tryings = 139, bot id = 8855624248)
+2026-06-25 10:59:14,518 | INFO | aiogram.dispatcher | Connection established (tryings = 140, bot id = 8855624248)
+2026-06-25 11:01:41,500 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:06:40 +05)" was missed by 0:00:01.030972
+2026-06-25 11:06:40,479 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:11:40 +05)" (scheduled at 2026-06-25 11:06:40.469746+05:00)
+2026-06-25 11:06:40,536 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:11:40 +05)" executed successfully
+2026-06-25 11:11:40,484 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:16:40 +05)" (scheduled at 2026-06-25 11:11:40.469746+05:00)
+2026-06-25 11:11:40,548 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:16:40 +05)" executed successfully
+2026-06-25 11:16:40,481 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:21:40 +05)" (scheduled at 2026-06-25 11:16:40.469746+05:00)
+2026-06-25 11:16:40,549 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:21:40 +05)" executed successfully
+2026-06-25 11:17:58,069 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 11:17:58,077 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 11:18:09,823 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-25 11:21:40,492 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:26:40 +05)" (scheduled at 2026-06-25 11:21:40.469746+05:00)
+2026-06-25 11:21:40,517 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:26:40 +05)" executed successfully
+2026-06-25 11:26:40,484 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:31:40 +05)" (scheduled at 2026-06-25 11:26:40.469746+05:00)
+2026-06-25 11:26:40,486 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:31:40 +05)" executed successfully
+2026-06-25 11:31:40,480 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:36:40 +05)" (scheduled at 2026-06-25 11:31:40.469746+05:00)
+2026-06-25 11:31:40,480 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:36:40 +05)" executed successfully
+2026-06-25 11:36:40,483 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:41:40 +05)" (scheduled at 2026-06-25 11:36:40.469746+05:00)
+2026-06-25 11:36:40,483 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:41:40 +05)" executed successfully
+2026-06-25 11:41:40,477 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:46:40 +05)" (scheduled at 2026-06-25 11:41:40.469746+05:00)
+2026-06-25 11:41:40,502 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:46:40 +05)" executed successfully
+2026-06-25 11:48:00,574 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 11:48:00,574 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 11:48:00,580 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:51:40 +05)" was missed by 0:01:20.104475
+2026-06-25 11:48:27,560 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-25 11:51:40,486 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:56:40 +05)" (scheduled at 2026-06-25 11:51:40.469746+05:00)
+2026-06-25 11:51:40,486 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 11:56:40 +05)" executed successfully
+2026-06-25 11:56:40,472 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:01:40 +05)" (scheduled at 2026-06-25 11:56:40.469746+05:00)
+2026-06-25 11:56:40,475 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:01:40 +05)" executed successfully
+2026-06-25 12:01:40,473 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:06:40 +05)" (scheduled at 2026-06-25 12:01:40.469746+05:00)
+2026-06-25 12:01:40,498 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:06:40 +05)" executed successfully
+2026-06-25 12:06:40,471 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:11:40 +05)" (scheduled at 2026-06-25 12:06:40.469746+05:00)
+2026-06-25 12:06:40,535 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:11:40 +05)" executed successfully
+2026-06-25 12:11:40,487 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:16:40 +05)" (scheduled at 2026-06-25 12:11:40.469746+05:00)
+2026-06-25 12:11:40,488 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:16:40 +05)" executed successfully
+2026-06-25 12:16:40,479 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:21:40 +05)" (scheduled at 2026-06-25 12:16:40.469746+05:00)
+2026-06-25 12:16:40,479 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:21:40 +05)" executed successfully
+2026-06-25 12:21:40,490 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:26:40 +05)" (scheduled at 2026-06-25 12:21:40.469746+05:00)
+2026-06-25 12:21:40,490 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:26:40 +05)" executed successfully
+2026-06-25 12:26:40,475 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:31:40 +05)" (scheduled at 2026-06-25 12:26:40.469746+05:00)
+2026-06-25 12:26:40,499 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 12:31:40 +05)" executed successfully
+2026-06-25 12:58:31,180 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 12:58:31,183 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 12:58:31,190 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:01:40 +05)" was missed by 0:01:50.720928
+2026-06-25 12:58:44,716 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-25 13:01:40,469 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:06:40 +05)" (scheduled at 2026-06-25 13:01:40.469746+05:00)
+2026-06-25 13:01:40,478 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:06:40 +05)" executed successfully
+2026-06-25 13:12:03,577 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 13:12:03,589 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 13:12:03,589 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:16:40 +05)" was missed by 0:00:23.120139
+2026-06-25 13:12:15,232 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-25 13:16:40,484 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:21:40 +05)" (scheduled at 2026-06-25 13:16:40.469746+05:00)
+2026-06-25 13:16:40,492 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:21:40 +05)" executed successfully
+2026-06-25 13:18:03,129 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 13:18:03,129 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 13:18:14,706 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8855624248)
+2026-06-25 13:21:40,478 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:26:40 +05)" (scheduled at 2026-06-25 13:21:40.469746+05:00)
+2026-06-25 13:21:40,481 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:26:40 +05)" executed successfully
+2026-06-25 13:35:23,650 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-06-25 13:35:23,650 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8855624248)
+2026-06-25 13:35:23,666 | WARNING | apscheduler.executors.default | Run time of job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-25 13:36:40 +05)" was missed by 0:03:43.196280
+2026-06-26 18:22:24,689 | INFO | __main__ | ✅ Database initialized
+2026-06-26 18:22:24,961 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 18:22:24,963 | INFO | apscheduler.scheduler | Added job "send_reminders" to job store "default"
+2026-06-26 18:22:24,963 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-26 18:22:24,964 | INFO | __main__ | 🚀 RestaurantBot ishga tushdi!
+2026-06-26 18:22:25,460 | INFO | aiogram.dispatcher | Start polling
+2026-06-26 18:22:25,641 | INFO | aiogram.dispatcher | Run polling for bot @SHRIFT_X_BOT id=8855624248 - 'Красивый Шрифт'
+2026-06-26 18:23:28,276 | INFO | aiogram.event | Update id=913508344 is handled. Duration 671 ms by bot id=8855624248
+2026-06-26 18:23:31,813 | INFO | aiogram.event | Update id=913508345 is handled. Duration 139 ms by bot id=8855624248
+2026-06-26 18:27:24,963 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:32:24 +05)" (scheduled at 2026-06-26 18:27:24.961594+05:00)
+2026-06-26 18:27:25,025 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:32:24 +05)" executed successfully
+2026-06-26 18:32:24,978 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:37:24 +05)" (scheduled at 2026-06-26 18:32:24.961594+05:00)
+2026-06-26 18:32:25,025 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:37:24 +05)" executed successfully
+2026-06-26 18:37:24,963 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:42:24 +05)" (scheduled at 2026-06-26 18:37:24.961594+05:00)
+2026-06-26 18:37:24,968 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:42:24 +05)" executed successfully
+2026-06-26 18:42:25,007 | INFO | apscheduler.executors.default | Running job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:47:24 +05)" (scheduled at 2026-06-26 18:42:24.961594+05:00)
+2026-06-26 18:42:25,039 | INFO | apscheduler.executors.default | Job "send_reminders (trigger: interval[0:05:00], next run at: 2026-06-26 18:47:24 +05)" executed successfully
